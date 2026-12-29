@@ -1,0 +1,2052 @@
+{
+ "rules": {
+  "resnet_cut": 0.5460534691810608,
+  "unet_cut": 0.42351341247558594,
+  "top_k": 32,
+  "radius": 25.6
+ },
+ "totals": {
+  "gears": 38,
+  "photos": 119,
+  "correct": 37,
+  "false_alarm": 0,
+  "missed": 1,
+  "hold": 27
+ },
+ "gears": [
+  {
+   "gear_id": "010",
+   "truth": "normal",
+   "resnet": 0.014863851480185986,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.2967570424079895,
+     "peak": {
+      "x": 511,
+      "y": 0
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.3765120506286621,
+     "peak": {
+      "x": 223,
+      "y": 143
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.3604554533958435,
+     "peak": {
+      "x": 224,
+      "y": 146
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3124784827232361,
+     "peak": {
+      "x": 253,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.3819811940193176,
+     "peak": {
+      "x": 216,
+      "y": 147
+     },
+     "quality": []
+    },
+    {
+     "light": "511",
+     "score": 0.38476425409317017,
+     "peak": {
+      "x": 214,
+      "y": 144
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "018",
+   "truth": "normal",
+   "resnet": 0.003740520216524601,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3350815176963806,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.34510859847068787,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.37566709518432617,
+     "peak": {
+      "x": 224,
+      "y": 152
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.34697669744491577,
+     "peak": {
+      "x": 251,
+      "y": 122
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.39307278394699097,
+     "peak": {
+      "x": 203,
+      "y": 85
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.3389108180999756,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "021",
+   "truth": "normal",
+   "resnet": 0.0010383249027654529,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.2896929979324341,
+     "peak": {
+      "x": 511,
+      "y": 0
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3529089391231537,
+     "peak": {
+      "x": 233,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.35039493441581726,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3026888370513916,
+     "peak": {
+      "x": 253,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.3814135491847992,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "511",
+     "score": 0.35358983278274536,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "024",
+   "truth": "normal",
+   "resnet": 0.06146549433469772,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.350198894739151,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.36840635538101196,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.33486855030059814,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.319172203540802,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.3690200448036194,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "511",
+     "score": 0.36160433292388916,
+     "peak": {
+      "x": 237,
+      "y": 126
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "028",
+   "truth": "defect",
+   "resnet": 0.05586490035057068,
+   "verdict": "defect",
+   "path": "same-spot",
+   "photos_used": 3,
+   "distance": 1.4142135623730951,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3900678753852844,
+     "peak": {
+      "x": 257,
+      "y": 384
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.4150659143924713,
+     "peak": {
+      "x": 238,
+      "y": 143
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.5269973874092102,
+     "peak": {
+      "x": 256,
+      "y": 385
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "031",
+   "truth": "normal",
+   "resnet": 0.009776510298252106,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 5,
+   "distance": 246.20316813558676,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3267747759819031,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3504870533943176,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.33340713381767273,
+     "peak": {
+      "x": 233,
+      "y": 126
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3107861876487732,
+     "peak": {
+      "x": 511,
+      "y": 0
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.5079256296157837,
+     "peak": {
+      "x": 253,
+      "y": 385
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "034",
+   "truth": "normal",
+   "resnet": 0.005109335295855999,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3356390595436096,
+     "peak": {
+      "x": 242,
+      "y": 119
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3871099650859833,
+     "peak": {
+      "x": 208,
+      "y": 143
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.3724301755428314,
+     "peak": {
+      "x": 201,
+      "y": 86
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.34245049953460693,
+     "peak": {
+      "x": 252,
+      "y": 124
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.407179594039917,
+     "peak": {
+      "x": 224,
+      "y": 146
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.34855568408966064,
+     "peak": {
+      "x": 232,
+      "y": 126
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "036",
+   "truth": "normal",
+   "resnet": 0.0978451520204544,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 4,
+   "distance": 54.48853090330111,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3594263792037964,
+     "peak": {
+      "x": 243,
+      "y": 138
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.39450693130493164,
+     "peak": {
+      "x": 223,
+      "y": 147
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.38817721605300903,
+     "peak": {
+      "x": 292,
+      "y": 351
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.43944260478019714,
+     "peak": {
+      "x": 252,
+      "y": 388
+     },
+     "quality": [
+      "contrast"
+     ]
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "039",
+   "truth": "normal",
+   "resnet": 0.012855611741542816,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.32333827018737793,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3464863896369934,
+     "peak": {
+      "x": 231,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.34177565574645996,
+     "peak": {
+      "x": 216,
+      "y": 148
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3213118314743042,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.34876003861427307,
+     "peak": {
+      "x": 232,
+      "y": 126
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.3343623876571655,
+     "peak": {
+      "x": 232,
+      "y": 126
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "048",
+   "truth": "normal",
+   "resnet": 0.01553072314709425,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 4,
+   "distance": 65.80273550544841,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3353285491466522,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.39782023429870605,
+     "peak": {
+      "x": 227,
+      "y": 151
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.41246598958969116,
+     "peak": {
+      "x": 307,
+      "y": 354
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.5288875102996826,
+     "peak": {
+      "x": 254,
+      "y": 393
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "054",
+   "truth": "normal",
+   "resnet": 0.07719869166612625,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 3,
+   "distance": 249.12848090894786,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3558807373046875,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.40503785014152527,
+     "peak": {
+      "x": 216,
+      "y": 139
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.4441351890563965,
+     "peak": {
+      "x": 251,
+      "y": 388
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "055",
+   "truth": "normal",
+   "resnet": 0.10244898498058319,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 3,
+   "distance": 241.40629652103112,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3340916335582733,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.4152257442474365,
+     "peak": {
+      "x": 220,
+      "y": 145
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.4872019290924072,
+     "peak": {
+      "x": 254,
+      "y": 384
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "056",
+   "truth": "normal",
+   "resnet": 0.08065000921487808,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3480037748813629,
+     "peak": {
+      "x": 247,
+      "y": 125
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.2993953824043274,
+     "peak": {
+      "x": 511,
+      "y": 0
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.36044174432754517,
+     "peak": {
+      "x": 210,
+      "y": 152
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.32640916109085083,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.32555311918258667,
+     "peak": {
+      "x": 201,
+      "y": 147
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.30922365188598633,
+     "peak": {
+      "x": 511,
+      "y": 0
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "058",
+   "truth": "normal",
+   "resnet": 0.030377887189388275,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 2,
+   "distance": 245.16525039246488,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3139752745628357,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.4935134947299957,
+     "peak": {
+      "x": 252,
+      "y": 384
+     },
+     "quality": [
+      "dark"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "059",
+   "truth": "normal",
+   "resnet": 0.004345995374023914,
+   "verdict": "normal",
+   "path": "different-spot",
+   "photos_used": 5,
+   "distance": 249.45139807184887,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.30459892749786377,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.33989089727401733,
+     "peak": {
+      "x": 204,
+      "y": 135
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.42210865020751953,
+     "peak": {
+      "x": 238,
+      "y": 139
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3234211802482605,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.5172725915908813,
+     "peak": {
+      "x": 253,
+      "y": 388
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "060",
+   "truth": "defect",
+   "resnet": 0.00715595530346036,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.31771957874298096,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.36280250549316406,
+     "peak": {
+      "x": 196,
+      "y": 92
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.3561851978302002,
+     "peak": {
+      "x": 224,
+      "y": 147
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.31485334038734436,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.3906298875808716,
+     "peak": {
+      "x": 224,
+      "y": 147
+     },
+     "quality": []
+    },
+    {
+     "light": "511",
+     "score": 0.3870081603527069,
+     "peak": {
+      "x": 222,
+      "y": 152
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "069",
+   "truth": "normal",
+   "resnet": 0.008091448806226254,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.2986069321632385,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3382401466369629,
+     "peak": {
+      "x": 229,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.35442283749580383,
+     "peak": {
+      "x": 217,
+      "y": 152
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.3183740973472595,
+     "peak": {
+      "x": 254,
+      "y": 119
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.3759816884994507,
+     "peak": {
+      "x": 208,
+      "y": 144
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.3443785607814789,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "073",
+   "truth": "normal",
+   "resnet": 0.006816932465881109,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.297945111989975,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.35152217745780945,
+     "peak": {
+      "x": 233,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.33297842741012573,
+     "peak": {
+      "x": 217,
+      "y": 143
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.32418203353881836,
+     "peak": {
+      "x": 253,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.3489219546318054,
+     "peak": {
+      "x": 233,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "511",
+     "score": 0.3549283742904663,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "084",
+   "truth": "normal",
+   "resnet": 0.01367011945694685,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.29134202003479004,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.35345232486724854,
+     "peak": {
+      "x": 206,
+      "y": 88
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.3828030228614807,
+     "peak": {
+      "x": 218,
+      "y": 143
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3180358409881592,
+     "peak": {
+      "x": 252,
+      "y": 121
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.39048123359680176,
+     "peak": {
+      "x": 217,
+      "y": 147
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.34834572672843933,
+     "peak": {
+      "x": 208,
+      "y": 147
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "087",
+   "truth": "normal",
+   "resnet": 0.09163839370012283,
+   "verdict": "normal",
+   "path": "no-alert",
+   "photos_used": 6,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3042362630367279,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": []
+    },
+    {
+     "light": "503",
+     "score": 0.39768844842910767,
+     "peak": {
+      "x": 224,
+      "y": 142
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.40342286229133606,
+     "peak": {
+      "x": 207,
+      "y": 83
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.311739981174469,
+     "peak": {
+      "x": 253,
+      "y": 118
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.4193589687347412,
+     "peak": {
+      "x": 252,
+      "y": 384
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.38384416699409485,
+     "peak": {
+      "x": 224,
+      "y": 147
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "088",
+   "truth": "normal",
+   "resnet": 0.023511072620749474,
+   "verdict": "normal",
+   "path": "single-alert",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.5061111450195312,
+     "peak": {
+      "x": 256,
+      "y": 385
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "154",
+   "truth": "defect",
+   "resnet": 0.7913250923156738,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3059396743774414,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.35533174872398376,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.37988391518592834,
+     "peak": {
+      "x": 202,
+      "y": 149
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.31306225061416626,
+     "peak": {
+      "x": 253,
+      "y": 119
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.38462960720062256,
+     "peak": {
+      "x": 216,
+      "y": 147
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.35158097743988037,
+     "peak": {
+      "x": 208,
+      "y": 151
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "195",
+   "truth": "defect",
+   "resnet": 0.7895402908325195,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.5424424409866333,
+     "peak": {
+      "x": 253,
+      "y": 392
+     },
+     "quality": [
+      "contrast"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "236",
+   "truth": "defect",
+   "resnet": 0.7146446704864502,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.30176469683647156,
+     "peak": {
+      "x": 511,
+      "y": 0
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.37391263246536255,
+     "peak": {
+      "x": 205,
+      "y": 141
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.3899497389793396,
+     "peak": {
+      "x": 219,
+      "y": 147
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.3128771483898163,
+     "peak": {
+      "x": 253,
+      "y": 119
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.40094244480133057,
+     "peak": {
+      "x": 224,
+      "y": 146
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.3845895528793335,
+     "peak": {
+      "x": 208,
+      "y": 143
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "361",
+   "truth": "defect",
+   "resnet": 0.6829940676689148,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3183962404727936,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.4009455442428589,
+     "peak": {
+      "x": 210,
+      "y": 82
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.3328125476837158,
+     "peak": {
+      "x": 217,
+      "y": 151
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.334638774394989,
+     "peak": {
+      "x": 253,
+      "y": 121
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.5430976152420044,
+     "peak": {
+      "x": 258,
+      "y": 384
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "372",
+   "truth": "defect",
+   "resnet": 0.933169424533844,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.37276583909988403,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.37433892488479614,
+     "peak": {
+      "x": 198,
+      "y": 85
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.35457637906074524,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.35342180728912354,
+     "peak": {
+      "x": 246,
+      "y": 138
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.3927709460258484,
+     "peak": {
+      "x": 193,
+      "y": 84
+     },
+     "quality": []
+    },
+    {
+     "light": "511",
+     "score": 0.35269325971603394,
+     "peak": {
+      "x": 236,
+      "y": 126
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "441",
+   "truth": "defect",
+   "resnet": 0.8388149738311768,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3051966428756714,
+     "peak": {
+      "x": 251,
+      "y": 120
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3583533763885498,
+     "peak": {
+      "x": 213,
+      "y": 146
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.3761495053768158,
+     "peak": {
+      "x": 224,
+      "y": 140
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.3303047716617584,
+     "peak": {
+      "x": 253,
+      "y": 120
+     },
+     "quality": []
+    },
+    {
+     "light": "509",
+     "score": 0.48455607891082764,
+     "peak": {
+      "x": 252,
+      "y": 388
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "475",
+   "truth": "defect",
+   "resnet": 0.9798240661621094,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3783426284790039,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.37273088097572327,
+     "peak": {
+      "x": 186,
+      "y": 91
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "505",
+     "score": 0.38531404733657837,
+     "peak": {
+      "x": 222,
+      "y": 150
+     },
+     "quality": [
+      "dark"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.38734757900238037,
+     "peak": {
+      "x": 252,
+      "y": 379
+     },
+     "quality": [
+      "glare",
+      "dark"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.3987092971801758,
+     "peak": {
+      "x": 208,
+      "y": 152
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "511",
+     "score": 0.41054731607437134,
+     "peak": {
+      "x": 304,
+      "y": 351
+     },
+     "quality": [
+      "dark"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_005",
+   "truth": "defect",
+   "resnet": 0.9930971264839172,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.6957575678825378,
+     "peak": {
+      "x": 263,
+      "y": 367
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "defect_006",
+   "truth": "defect",
+   "resnet": 0.9918334484100342,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.6147134304046631,
+     "peak": {
+      "x": 258,
+      "y": 401
+     },
+     "quality": [
+      "contrast"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_007",
+   "truth": "defect",
+   "resnet": 0.981351912021637,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.49746280908584595,
+     "peak": {
+      "x": 252,
+      "y": 392
+     },
+     "quality": [
+      "glare"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_008",
+   "truth": "defect",
+   "resnet": 0.9736118912696838,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.6567138433456421,
+     "peak": {
+      "x": 263,
+      "y": 385
+     },
+     "quality": [
+      "dark",
+      "contrast"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_009",
+   "truth": "defect",
+   "resnet": 0.9325951933860779,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.6638885736465454,
+     "peak": {
+      "x": 263,
+      "y": 385
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "defect_013",
+   "truth": "defect",
+   "resnet": 0.817954957485199,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.523297905921936,
+     "peak": {
+      "x": 254,
+      "y": 385
+     },
+     "quality": [
+      "contrast"
+     ]
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_014",
+   "truth": "defect",
+   "resnet": 0.9823415875434875,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.5289554595947266,
+     "peak": {
+      "x": 251,
+      "y": 388
+     },
+     "quality": []
+    }
+   ],
+   "hold": false
+  },
+  {
+   "gear_id": "defect_016",
+   "truth": "defect",
+   "resnet": 0.9575200080871582,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.37684008479118347,
+     "peak": {
+      "x": 243,
+      "y": 138
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.35730475187301636,
+     "peak": {
+      "x": 209,
+      "y": 135
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.3781015872955322,
+     "peak": {
+      "x": 234,
+      "y": 142
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "507",
+     "score": 0.5459159016609192,
+     "peak": {
+      "x": 258,
+      "y": 388
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_017",
+   "truth": "defect",
+   "resnet": 0.9196506142616272,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.3255770802497864,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.3778780698776245,
+     "peak": {
+      "x": 219,
+      "y": 151
+     },
+     "quality": []
+    },
+    {
+     "light": "505",
+     "score": 0.41186487674713135,
+     "peak": {
+      "x": 241,
+      "y": 141
+     },
+     "quality": []
+    },
+    {
+     "light": "507",
+     "score": 0.41150349378585815,
+     "peak": {
+      "x": 249,
+      "y": 385
+     },
+     "quality": [
+      "contrast"
+     ]
+    },
+    {
+     "light": "509",
+     "score": 0.5422416925430298,
+     "peak": {
+      "x": 254,
+      "y": 388
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  },
+  {
+   "gear_id": "defect_018",
+   "truth": "defect",
+   "resnet": 0.9340736269950867,
+   "verdict": "defect",
+   "path": "first-photo",
+   "photos_used": 1,
+   "distance": null,
+   "views": [
+    {
+     "light": "501",
+     "score": 0.359586238861084,
+     "peak": {
+      "x": 243,
+      "y": 139
+     },
+     "quality": [
+      "glare"
+     ]
+    },
+    {
+     "light": "503",
+     "score": 0.5708091259002686,
+     "peak": {
+      "x": 258,
+      "y": 388
+     },
+     "quality": []
+    }
+   ],
+   "hold": true
+  }
+ ]
+}

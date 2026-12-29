@@ -1,0 +1,15 @@
+/app/models/
+/app/data/photos/
+/app/data/masks/
+/tests/.fixtures/
+/_work/
+/.venv/
+/node_modules/
+__pycache__/
+*.pyc
+*.zip
+*.pt
+*.pth
+*.onnx
+.env
+.env.*

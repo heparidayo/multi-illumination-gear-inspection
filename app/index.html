@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark">
+<title>다중 조명 기반 금속 기어 결함 검사</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div id="boot" class="boot">
+  <p><b>화면을 준비하고 있습니다.</b></p>
+  <p>이 문구가 계속 보이면 파일을 직접 열지 말고 START.cmd로 실행해 주세요.</p>
+</div>
+
+<div id="app" class="app" hidden>
+
+  <header class="top">
+    <h1><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" aria-hidden="true">
+      <path d="M4 11V7Q4 4 7 4H11M21 4H25Q28 4 28 7V11M28 21V25Q28 28 25 28H21M11 28H7Q4 28 4 25V21"/>
+      <circle cx="16" cy="16" r="6.5"/><circle cx="16" cy="16" r="1.7" fill="currentColor" stroke="none"/>
+    </svg>기어 외관검사 <span>다중 조명</span></h1>
+    <p id="engine" class="engine" role="status"></p>
+    <div class="top-actions">
+      <button id="btn-upload" type="button">사진 넣기</button>
+      <button id="btn-batch" type="button">전체 검사</button>
+      <button id="btn-records" type="button">검사 기록</button>
+      <button id="btn-reset" type="button">새로 시작</button>
+    </div>
+  </header>
+  <div id="notice" class="notice" role="alert" hidden></div>
+  <main class="body">
+    <section id="guide" class="guide" aria-label="기어 선택"></section>
+    <section id="workspace" hidden>
+      <nav class="switcher" aria-label="기어 선택">
+        <h2 id="current"></h2>
+        <div id="quick"></div>
+        <button id="btn-list" type="button">기어 목록</button>
+        <div class="pager" role="group" aria-label="목록 순서로 이동">
+          <button id="btn-prev" type="button" aria-label="이전 기어" title="저장하지 않고 이전 기어 검사">‹ 이전</button>
+          <span id="position" aria-live="polite"></span>
+          <button id="btn-next" type="button" aria-label="다음 기어" title="저장하지 않고 다음 기어 검사">다음 ›</button>
+        </div>
+      </nav>
+      <section id="photos" class="photos" aria-label="사진 비교">
+        <div class="tools">
+          <button id="tg-heat" type="button" class="toggle" aria-pressed="true" title="히트맵과 AI 의심 위치 표시 전환 (H)">히트맵</button>
+          <div class="legend" id="legend" role="img">
+            0 <span class="legend-scale"><canvas id="legend-bar" width="256" height="1"></canvas><i id="legend-cut"></i></span> 1
+          </div>
+          <button id="tg-mask" type="button" class="toggle toggle-mask" aria-pressed="false" hidden>실제 흠집</button>
+          <div class="zoom" role="group" aria-label="함께 확대">
+            <button id="zoom-out" type="button" aria-label="축소">−</button>
+            <button id="zoom-fit" type="button" aria-label="화면 맞춤" title="배율 초기화"><output id="zoom-value">100%</output></button>
+            <button id="zoom-in" type="button" aria-label="확대">+</button>
+          </div>
+        </div>
+        <div class="panes">
+          <figure class="pane" id="pane-left"></figure>
+          <figure class="pane" id="pane-right"></figure>
+        </div>
+        <div id="live" class="live" aria-live="polite"></div>
+        <div class="caution">
+          <p class="key" id="key-ai"><i class="key-ai"></i>AI 의심 위치는 실제 흠집과 다를 수 있습니다.</p>
+          <p class="key" id="key-mask" hidden><i class="key-mask"></i>실제 흠집</p>
+        </div>
+      </section>
+      <aside id="result" class="result" aria-label="결과와 판정"></aside>
+    </section>
+  </main>
+  <footer class="foot"><span id="credit"></span></footer>
+</div>
+
+<dialog id="picker" class="modal picker" aria-labelledby="picker-title">
+  <div class="dialog-head"><h2 id="picker-title">기어 목록</h2><button id="close-list" type="button">닫기</button></div>
+  <dl id="totals" class="stats"></dl>
+  <p id="score"></p>
+  <div class="filter" role="group" aria-label="목록 선택">
+    <button id="filter-all" type="button" aria-pressed="true">전체</button>
+    <button id="filter-hold" type="button" aria-pressed="false">확인 필요</button>
+  </div>
+  <ul id="list" class="list"></ul>
+  <p id="list-empty" class="empty" hidden></p>
+</dialog>
+<dialog id="details" class="modal" aria-labelledby="detail-title">
+  <div class="dialog-head"><h2 id="detail-title">AI 판정 과정</h2><button id="close-detail" type="button">닫기</button></div>
+  <ol id="steps" class="steps"></ol>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<p id="announce" class="sr" aria-live="polite"></p>
+
+<dialog id="records" class="drawer" aria-labelledby="records-title"></dialog>
+<dialog id="upload" class="modal" aria-labelledby="upload-title"></dialog>
+<dialog id="reset" class="modal small" aria-labelledby="reset-title">
+  <div class="dialog-head"><h2 id="reset-title">새로 시작</h2></div>
+  <p id="reset-text" class="modal-text"></p>
+  <div class="dialog-foot">
+    <button id="reset-no" type="button" autofocus>취소</button>
+    <button id="reset-yes" type="button" class="danger">지우고 새로 시작</button>
+  </div>
+</dialog>
+</body>
+</html>
